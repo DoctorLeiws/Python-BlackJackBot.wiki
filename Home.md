@@ -14,20 +14,20 @@
 
 ## 菜单项设置
 
-与其他Telegram机器人一样，本机器人的设置需要通过BotFather进行菜单项设置。
+与其他Telegram机器人一样，本机器人的设置需要通过BotFather进行菜单项设置。输入`/mybots`，选择已创建bot名称，选择**Edit Bot/Edit Commands**，点击**Turn inline mode on**即可。
 
 ```bash
-start - 启动新游戏
-balance - 账户余额
-recharge - 充值虚拟货币
+start - 启动游戏
+balance - 账户查询
+recharge - 筹码充值
 stats - 游戏统计数据
 language - 更改语言
-stop - 停止当前游戏
 ```
 
 # 内联功能设置
 
-在默认情况下inline mode处于被禁用状态，也就是说默认情况下您所创建的机器人只能在固定对话框中运行，而开启inline mode则意味着您的机器人只要被@之后，在任意对话框中均可被调用，这常用于机器人发送邀请链接。
+在默认情况下inline mode处于被禁用状态，也就是说默认情况下您所创建的机器人只能在固定对话框中运行，而开启Inline mode则意味着您的机器人只要被@之后，在任意对话框中均可被调用，这常用于机器人发送邀请链接。。点击BotFather后，输入`/mybots`，选择已创建bot名称，选择**Bot Settings/Inline mode**，点击**Turn inline mode on**即可。
+
 
 
 
