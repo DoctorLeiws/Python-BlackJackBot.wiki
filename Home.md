@@ -12,7 +12,7 @@
 
 # 机器人设置
 
-## 菜单项设置
+## 命令行菜单项设置
 
 与其他Telegram机器人一样，本机器人的设置需要通过BotFather进行菜单项设置。输入`/mybots`，选择已创建bot名称，选择**Edit Bot/Edit Commands**，点击**Turn inline mode on**即可。
 
@@ -23,6 +23,8 @@ recharge - 筹码充值
 stats - 游戏统计数据
 language - 更改语言
 ```
+
+> 需要注意的是，命令行菜单项和触发小程序的Menu Button之间是互斥关系，所以需要确保Menu Button处于Disabled状态，同时命令行菜单项仅能在单一私聊场景中使用。
 
 # 内联功能设置
 
